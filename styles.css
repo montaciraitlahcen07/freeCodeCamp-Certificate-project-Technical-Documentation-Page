@@ -1,0 +1,53 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+}
+@media (min-width:400px) and (min-height: 100px) {
+  #navbar {
+    position: fixed;
+    left: 0;
+    top: 0;
+    width: 16.5rem;
+    height: 100%;
+    border-right: .2rem solid gray;
+    font-family: Arial, Helvetica, sans-serif;
+    overflow-y: scroll;
+  }
+  #navbar a,#navbar header {
+    padding: 1.2rem;
+    display: block;
+    font-family: Arial, Helvetica, sans-serif;
+    border-top: .11rem solid black;
+  }
+  #main-doc {
+    padding: 1.5rem;
+    margin-left: 16.5rem;
+    line-height: 1.6rem;
+  }
+  #navbar header {
+    font-size: x-large;
+  }
+  #main-doc header {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: x-large;
+    padding-top: 20px;
+    padding-bottom: 20px;
+  }
+  code {
+    background-color: rgb(240,240,240);
+    display: block;
+    padding-top: 1rem;
+    padding-bottom: 1rem;
+    padding-left: 1rem;
+    padding-right: .5rem;
+    margin-top: 1rem;
+    margin-bottom: 1rem;
+  }
+  a { 
+    text-decoration: none;
+  }
+  a, p, code,ul {
+    font-family: Arial, Helvetica, sans-serif;
+    color: rgb(67,67,67);
+  }
+}
